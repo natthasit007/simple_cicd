@@ -2,6 +2,8 @@
 
 React application built with Vite and deployed to GitHub Pages through GitHub Actions.
 
+The NPRU Smart Tram page is a frontend demo with sample stops and tram locations. Ride requests are simulated; live GPS and backend services are not connected.
+
 ## Development
 
 ```sh
