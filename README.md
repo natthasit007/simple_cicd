@@ -1,6 +1,6 @@
 # React GitHub Pages App
 
-React application built with Vite and deployed through GitHub Actions.
+React application built with Vite and deployed to GitHub Pages through GitHub Actions.
 
 ## Development
 
@@ -15,4 +15,6 @@ npm run dev
 npm run build
 ```
 
-The GitHub Actions workflow deploys the generated `dist` directory to GitHub Pages when changes are pushed to `main`.
+The workflow builds the app on pushes and pull requests targeting `main`. It deploys the generated `dist` directory when changes are pushed to `main`.
+
+In the repository settings, set **Pages > Build and deployment > Source** to **GitHub Actions**. The app will be available at `https://natthasit007.github.io/simple_cicd/`.
