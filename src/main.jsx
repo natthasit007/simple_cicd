@@ -190,7 +190,7 @@ function App() {
             <TramGlyph />
           </span>
           <span>
-            <strong>NPRU Smart Tram</strong>
+            <strong>NPRU Smart Tram 2027</strong>
             <small>ระบบติดตามรถรางมหาวิทยาลัย</small>
           </span>
         </a>
